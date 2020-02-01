@@ -17,3 +17,7 @@ Refactoring is the process of changing a software system in such a way that it d
 # Replace temp with query 
 * Temps are often a problem in that they cause a lot of parameters to be passed around when they don't have to be. 
 * They are particularly insidious in **long method**
+
+# Replace the conditional logic with polymorphism 
+* 'switch' statement is a bad idea to do the switch based on an attribute of another object. 
+* Type information generally tends to be more volatile. 
